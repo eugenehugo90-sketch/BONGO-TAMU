@@ -1,2 +1,0 @@
-# BONGO-TAMU
-bongo tamu 🤤
